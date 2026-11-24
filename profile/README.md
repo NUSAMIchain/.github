@@ -20,7 +20,7 @@
 ## Links
 
 - Website: https://nusami.xyz
-- X: https://x.com/NUSAMIchain
+- X: https://x.com/nusamichain
 - Docs: coming soon
 
 ## How we work
