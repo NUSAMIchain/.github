@@ -2,26 +2,29 @@
   <img src="banner.png" alt="NUSAMI" width="100%">
 </p>
 
-**NUSAMI is a public EVM blockchain with its own coin, NUS.** It runs on Hyperledger Besu (QBFT consensus) and comes with tools built into the network: a token launchpad, a DEX, a standard token creator, a token locker and a multisig wallet.
+**The AI-native chain where agents pay — with limits you control.**
 
-> **Status: test network.** A public testnet is coming. Test coins have no value. The contracts have not had an independent review yet. Nothing here is financial advice or a promise of any kind.
+NUSAMI is a public EVM blockchain with its own coin, NUS. It runs on Hyperledger Besu (QBFT consensus) and comes with tools built into the network.
+
+> **Public testnet — Day X, very soon.** Test coins have no value. The contracts have not had an independent review yet. Nothing here is financial advice or a promise of any kind.
 
 ## What is here
 
 | | |
 |---|---|
-| **Launchpad** | Create a token with a bonding curve and trade it right away. |
-| **Token Creator** | Create a standard NUS-20 token with optional mint and pause. |
-| **DEX** | Swap tokens and add liquidity. |
-| **Token Locker** | Lock tokens until a date you choose. No owner, no admin. |
-| **Multisig** | A shared wallet where several owners must confirm. Uses Safe contracts without changes. |
-| **NUSAMIScan** | Block explorer for the network (in progress). |
+| **Agent Pay** | HTTP 402 payments for AI agents, within limits that people set. |
+| **Nusign** | Multisig accounts (Safe contracts without changes), a token locker and spending limits for agents. |
+| **Nuswap** | Swap tokens, add liquidity and stake LP tokens in farms. |
+| **Sapad** | Launch a token on a bonding curve, or create a standard NUS-20 token. |
+| **Nusamiscan** | Block explorer for the network (in progress). |
+| **Faucet** | Free test NUS for the public test network. |
 
 ## Links
 
 - Website: https://nusami.xyz
-- X: https://x.com/nusamichain
-- Docs: coming soon
+- X: https://x.com/Nusamichain
+- Telegram news: https://t.me/oxNusami
+- Telegram chat: https://t.me/nusamichat
 
 ## How we work
 
